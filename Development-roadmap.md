@@ -1,3 +1,10 @@
+The workflow for this project will be to first look into random number generation for key seed phrases. This type of algorithm already exists in other applications, but we will need a way to implement it in the game engine’s language. From there a seed constructor can be created which will use the RNG to create seeds.
+
+Next, mockups for the project will need to be created in Kivy and Unity, to determine which engine to proceed with in production.
+
+Next, the project itself will need to start production. The work needed to be done for this project includes constructing the game world, programming basic interaction with the objects in the world, and incorporating the seed phrase algorithm into the game. The large majority of the work to be done will probably be building the game world itself, as this project can’t rely too heavily on reusing different models and art assets, at the risk of the game world becoming too repetitive and unmemorable.
+
+
 These time estimates are very broad - any of the tasks could take much longer, or less time than the estimate.
 
 Random Number Generator
