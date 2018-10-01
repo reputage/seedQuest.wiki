@@ -1,4 +1,4 @@
-# SeedQuest
+# SeedQuest: A 3D Mnemonic Game for Key Recovery
 
 ## Background
 
