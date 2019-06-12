@@ -8,7 +8,7 @@ The CLI is not case-sensitive. All inputs are converted to lowercase when parsed
 
 ## In-game help
 
-The commands currently available in the CLI can be viewed by entering the `_help_` command. Additionally, entering `_help commandName_` for a command will display additional information about that command.
+The commands currently available in the CLI can be viewed by entering the `help` command. Additionally, entering `help commandName` for a command will display additional information about that command.
 
 ## Available commands
 
@@ -59,7 +59,3 @@ The following commands are available for use with the CLI.
 
 - Performs the next action queued in the interactable log. Only works in Learn (rehearsal) mode.
 
-**Select action (int _siteID_, int _spotID_, int _action_)**
-
-- Performs an action, and adds it to the interactable log. Works in any mode.
-- Fails if fewer than three parameters are passed, if the parameters are not integers, or if an interactable with the specified _siteID_, and _spotID_ can't be found.
