@@ -20,6 +20,8 @@ The following commands are available for use with the CLI.
 - If a command is passed as input, returns additional information about that command
 - Available help topics include: help, print, get, movePlayer, loadScene, scenes, gameState, gameMode, showColliders, nextAction, selectAction
 
+<img width="365" alt="cli_help1" src="https://user-images.githubusercontent.com/30869523/59468597-b2ebaa80-8def-11e9-828e-664409ac68ef.png">
+
 **Print (string _input_)**
 
 - Print (or 'echo') the given input string to the console.
