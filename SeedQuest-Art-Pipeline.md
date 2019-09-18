@@ -1,4 +1,4 @@
-A presentation by Cameron Hughes and Jane Kim on what a general game art pipeline looks like and how it applies to SeedQuest's production. 
+A presentation by Cameron Hughes and Jane Kim on what a general game art pipeline looks like and how it applies to SeedQuest's production. (If Image details are hard to see, Right Click Image and select "Open Image in New Tab")
 
 ![](https://github.com/reputage/seedQuestAssets/blob/master/seedQuestGitHub/Wiki/SeedQuestArtPipeline/SeedQuest%20Art%20Pipeline-01.png)
 
